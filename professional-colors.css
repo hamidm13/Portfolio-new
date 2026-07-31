@@ -1,0 +1,68 @@
+/* Professional Color Overrides */
+
+/* Section backgrounds */
+.section-light {
+    background-color: #f8fafb !important;
+}
+
+.section-muted {
+    background-color: #e8f4f8 !important;
+}
+
+.section-dark {
+    background-color: #0f3d52 !important;
+}
+
+/* Section headings */
+.section-light h2,
+.section-muted h2 {
+    color: #0a2e3f !important;
+}
+
+/* About text */
+.about-text p {
+    color: #3a5563 !important;
+}
+
+/* Skills badges */
+.skills li {
+    background-color: #216a85 !important;
+    color: #ffffff !important;
+    border: none !important;
+    font-weight: 600 !important;
+    padding: 8px 18px !important;
+}
+
+/* Cards */
+.card {
+    border: 1px solid #d8e8ef !important;
+    box-shadow: 0 2px 12px rgba(15,61,82,0.08) !important;
+}
+
+.card:hover {
+    box-shadow: 0 8px 24px rgba(15,61,82,0.15) !important;
+}
+
+.card h3 {
+    color: #0a2e3f !important;
+    font-weight: 700 !important;
+}
+
+.card p {
+    color: #3a5563 !important;
+}
+
+/* Contact section */
+.contact-sub {
+    color: #b8d9e8 !important;
+}
+
+.contact-btn {
+    color: #0a2e3f !important;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2) !important;
+}
+
+.contact-btn:hover {
+    background-color: #f0f8fb !important;
+    color: #0a2e3f !important;
+}
